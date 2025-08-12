@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! I'm Pradeep Kumar — Cybersecurity Researcher, Ethical Hacker & IoT Security Enthusiast from India</h2>
+<h2 align="left">Hi 👋! I'm Pradeep Kumar — Cybersecurity & Ethical Hacking Enthusiast | IoT Security Learner from India</h2>
 
 ###
 
@@ -6,48 +6,47 @@
 
 ###
 
-💡 **Mission-driven** to secure the digital world by identifying vulnerabilities, hardening systems, and crafting innovative, scalable, and ethical security solutions.  
-🌐 <a href="https://cyberswipe.in" target="_blank">Portfolio Website</a> | 📧 **pradeepkumartb9@gmail.com**  
+💡 **Passionate learner** in the field of cybersecurity, exploring ways to identify vulnerabilities, secure systems, and develop innovative solutions for a safer digital world.  
+🎓 **3rd Year B.Tech Student** | 🌐 <a href="https://cyberswipe.in" target="_blank">Portfolio Website</a> | 📧 **pradeepkumar@vyberswipe.in**  
 
 ---
 
 ### 🚀 **About Me**
-- 🔐 **Expertise:** Penetration Testing · Vulnerability Assessment · Incident Response  
-- 🖥 **Domains:** IoT Security · Network Penetration Testing · Web Application Security  
-- 🧠 **Currently Exploring:** Malware Analysis · Digital Forensics · Cloud Security · Blockchain Security  
-- 🛠 **Core Skills:** Python · Java · JavaScript · C · C++ for **security automation & tool development**  
-- ⚡ **Strengths:** Deep analytical thinking, persistence, and precision in security testing  
+- 🔐 **Learning & Practicing:** Penetration Testing · Vulnerability Assessment · Incident Response  
+- 🖥 **Interests:** IoT Security · Network Security · Web Application Security  
+- 🧠 **Currently Exploring:** Malware Analysis · Digital Forensics · Cloud Security  
+- 🛠 **Skills Gained So Far:** Python · Java · JavaScript · C · C++ for security automation and tool creation  
+- ⚡ **Mindset:** Curious, persistent, and detail-oriented problem solver  
 - 🌱 **Current Projects:** ESP8266 Secure IoT Control Systems · 4K Video Call Pre-buffering Technology  
-- 🎯 **Goal:** To build open-source tools & awareness platforms that empower the next generation of ethical hackers
+- 🎯 **Goal:** To contribute to open-source cybersecurity tools & awareness campaigns while enhancing my expertise
 
 ---
 
 ### 🛡 **Featured Projects**
 - <a href="https://cyberswipe.in" target="_blank"><b>Cyber Swipe</b></a> – Event & resource hub for cybersecurity awareness & learning  
-- **IoT Secure Relay Control** – ESP8266 + Relay + Secure Communication for remote devices  
+- **IoT Secure Relay Control** – ESP8266 + Relay + Secure Communication  
 - **Phishing Awareness Campaign** – Public training, awareness content & attack simulations  
 - **Vulnerability Scanner Tool** – Custom engine for detecting OWASP Top 10 vulnerabilities  
-- **Secure API Gateway** – Designed API protection layer for sensitive transactions  
 
 ---
 
 ### 🧰 **Tech Arsenal**
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="c++ logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" />
 </div>
 
 ---
