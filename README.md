@@ -7,7 +7,7 @@
 ###
 
 💡 **Passionate learner** in the field of cybersecurity, exploring ways to identify vulnerabilities, secure systems, and develop innovative solutions for a safer digital world.  
-🎓 **3rd Year B.Tech Student** | 🌐 <a href="https://cyberswipe.in" target="_blank">Portfolio Website</a> | 📧 **pradeepkumar@vyberswipe.in**  
+🎓 **3rd Year B.Tech Student** | 🌐 <a href="https://cyberswipe.in" target="_blank">Portfolio Website</a> | 📧 **pradeepkumar@cyberswipe.in**  
 
 ---
 
@@ -51,12 +51,6 @@
 
 ---
 
-### 📊 **GitHub Insights**
-![Pradeep's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)  
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=radical)  
-
----
 
 ### 🌐 **Connect with Me**
 <div align="left">
